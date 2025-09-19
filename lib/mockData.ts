@@ -433,7 +433,7 @@ export const mockProducts: Product[] = [
       "Caña de mosca de grafito IM12 con sistema Helix, acción extra-rápida, liviana y precisa, diseñada para máxima performance en todo tipo de lanzamientos.",
     fullDescription:
       "Las PROFISH MCX representan un gran avance en rendimiento y control de acción de pesca, con grafito de alto módulo IM12 y sistema Helix que permite enrollar y dar forma a la vara gradualmente, asegurando máxima calidad. Con diseño delgado, gran respuesta y balance, son cañas extra-rápidas probadas en condiciones intensivas, capaces de manejar desde tippets finos hasta peces de gran porte. Incluyen puntera extra, estuche y funda, con acabado gris semi-mate que evita reflejos.",
-    price: 750000,
+    price: 890000,
     category: "cañas",
     image: "/PROFISHMCX/3.webp",
     additionalImages: [
@@ -488,7 +488,7 @@ export const mockProducts: Product[] = [
       "Caña especializada para pesca al hilo español y técnicas europeas con ninfas, grafito IM12 y sistema Helix.",
     fullDescription:
       "La PROFISH Tacto fue desarrollada para pesca al hilo español y técnicas de tensión europeas con ninfas. Su diseño delgado y liviano, acción rápida y gran respuesta la convierten en una herramienta precisa y sensible, con excelente balance y capacidad de combate. Construida con grafito IM12 y sistema Helix, incluye puntera extra y acabado gris semi-mate para evitar reflejos. Equipada con herrajes de alta calidad, funda y estuche PVC forrado en Cordura.",
-    price: 780000,
+    price: 920000,
     category: "cañas",
     image: "/PROFISHTACTO/1.webp",
     additionalImages: ["/PROFISHTACTO/2.webp"],
@@ -534,7 +534,7 @@ export const mockProducts: Product[] = [
       "Caña de acción rápida, versátil para principiantes y como caña de repuesto, diseñada en grafito estándar.",
     fullDescription:
       "Las cañas PROFISH Black, construidas en grafito de módulo estándar, ofrecen acción rápida y una estructura sólida, ideales para pescadores principiantes, como caña de repuesto o para ambientes exigentes. Con buena capacidad de carga progresiva, son versátiles para diferentes líneas y moscas. Disponibles en modelos #5/6 y #7/8, con guías de óxido de titanio y cromo endurecido, empuñadura de espuma EVA y mango de pelea en modelos mayores.",
-    price: 200000,
+    price: 240000,
     category: "cañas",
     image: "/PROFISHBLACK/1.webp",
     additionalImages: [
@@ -585,13 +585,13 @@ export const mockProducts: Product[] = [
       "Caña rápida y balanceada en grafito IM6, versátil para Patagonia y pesca de truchas o dorados.",
     fullDescription:
       "Las PROFISH Beta son cañas de acción rápida fabricadas en grafito IM6, diseñadas como herramienta versátil para diversos escenarios de pesca. Ofrecen gran velocidad de línea, loops cerrados y control en distancias largas o condiciones difíciles. Disponibles en modelos para líneas #3 a #8, con guías de óxido de titanio y cromo endurecido, porta reel de aluminio anodizado y empuñadura de corcho AAA.",
-    price: 295000,
+    price: 340000,
     category: "cañas",
     image: "/PROFISHBETA/1.webp",
     additionalImages: [
       "/PROFISHBETA/2.webp",
-      "/PROFISHALFA/3.webp",
-      "/PROFISHALFA/4.webp",
+      "/PROFISHBETA/3.webp",
+      "/PROFISHBETA/4.webp",
     ],
     inStock: true,
     features: [
@@ -641,7 +641,7 @@ export const mockProducts: Product[] = [
       "Caña de acción media-rápida y buen balance, adaptable a diferentes estilos y situaciones de pesca.",
     fullDescription:
       "Las PROFISH Alfa ofrecen acción media-rápida, excelente balance y capacidad de carga progresiva para usar líneas más livianas o pesadas. Disponibles en modelos desde #3/4 hasta #7/8, son cañas versátiles para pesca general de truchas y otros peces, con guías de óxido de titanio y cromo endurecido, empuñadura de corcho AA y refuerzos en espuma alta densidad.",
-    price: 235000,
+    price: 280000,
     category: "cañas",
     image: "/PROFISHALFA/1.webp",
     additionalImages: [
@@ -1244,7 +1244,7 @@ export const mockProducts: Product[] = [
     name: "Reel ProFish Serie AIRE",
     description: "Reel profesional con numeración 5/6-7/8-9/10, disponible en dorado y plateado",
     fullDescription: "Reel de alta calidad de la serie AIRE de ProFish, diseñado para pescadores exigentes. Disponible en diferentes numeraciones para adaptarse a diversas necesidades de pesca.",
-    price: 340000,
+    price: 400000,
     category: "reels",
     image: "/IMAGENESPRODUCTOS/1012.jpg",
     additionalImages: [
@@ -1297,7 +1297,7 @@ export const mockProducts: Product[] = [
     name: "Reel ProFish Serie UNO",
     description: "Reel con numeración 5/6-7/8, disponible en color negro",
     fullDescription: "Reel de la serie UNO de ProFish, diseñado para pescadores que buscan calidad y rendimiento a un precio accesible.",
-    price: 90000,
+    price: 120000,
     category: "reels",
     image: "/IMAGENESPRODUCTOS/1013.png",
     additionalImages: [

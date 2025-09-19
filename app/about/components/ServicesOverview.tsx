@@ -57,7 +57,7 @@ export function ServicesOverview() {
     },
     {
       name: "Limay Inferior",
-      price: { vadeo: 100, flotada: 200 },
+      price: { vadeo: 200, flotada: 300 },
       rivers: ["Arroyito", "Senillosa", "China Muerta"]
     }
   ]
